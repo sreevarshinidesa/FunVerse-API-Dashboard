@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FunVerse API Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🎉 FunVerse API Dashboard</h1>
+
+    <button onclick="toggleTheme()" class="theme-btn">
+      🌙 Toggle Theme
+    </button>
+
+    <div class="card">
+
+      <h2 id="setup">Click below to get a joke 😄</h2>
+      <h3 id="punchline"></h3>
+
+      <div class="buttons">
+        <button onclick="getJoke()">😂 New Joke</button>
+        <button onclick="copyJoke()">📋 Copy</button>
+        <button onclick="saveJoke()">❤️ Save</button>
+      </div>
+
+      <p id="status"></p>
+
+    </div>
+
+    <h2>❤️ Saved Jokes</h2>
+
+    <input
+      type="text"
+      id="searchBox"
+      placeholder="Search saved jokes..."
+      onkeyup="searchJokes()">
+
+    <ul id="savedList"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
